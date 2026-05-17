@@ -1,0 +1,8 @@
+{
+  "project": "Power-Aware SoC",
+  "baseline_power_mW": 100.0,
+  "min_power_mW": 0.5555555555555557,
+  "max_savings_pct": 99.4,
+  "clock_gating": true,
+  "dvfs_levels": 4
+}
